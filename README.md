@@ -12,6 +12,7 @@ Marketing has changed. Buyers ask ChatGPT, Gemini and Perplexity what to buy, an
 |---|---|
 | **[ai-marketing-skills](https://github.com/SandrineZambou/ai-marketing-skills)** | 30 expert marketing skills for Claude Code, Claude.ai, Codex and Cursor: positioning, copywriting, SEO and AI search, email, ads, CRO, analytics, budgets and board reporting |
 | **[marketing-humanizer](https://github.com/SandrineZambou/marketing-humanizer)** | Make AI marketing copy sound like your brand, not like AI: audit 33 marketing AI tells, humanize drafts with every fact kept, build a voice guide from your own texts |
+| **[seo-geo-skills](https://github.com/SandrineZambou/seo-geo-skills)** | SEO + AI search (GEO/AEO) audit suite: 10 skills to get found on Google and cited by ChatGPT, Perplexity, Gemini and AI Overviews, with a client-ready report |
 
 More skill packs are on the way. Star or watch the repos to get them first.
 
@@ -24,6 +25,7 @@ More skill packs are on the way. Star or watch the repos to get them first.
 ```bash
 npx skills add SandrineZambou/ai-marketing-skills
 npx skills add SandrineZambou/marketing-humanizer
+npx skills add SandrineZambou/seo-geo-skills
 ```
 
 ---
